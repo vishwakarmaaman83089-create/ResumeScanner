@@ -1,106 +1,104 @@
+<div align="center">
+
+<img src="frontend/logo.svg" width="72" alt="">
+
 # Smart Resume Screener
 
-A resume screener for recruiters where every score has proof. It ranks resumes against a job, checks claims for
-supporting evidence, and finds people with transferable skills.
+**Find the right people, with proof.**
+
+A resume screener for recruiters that shows the exact resume line behind every score.
+
+![Node.js](https://img.shields.io/badge/Node.js-22+-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
+
+### [▶ Try the live demo](PASTE-YOUR-LIVE-LINK-HERE)
+
+*The free server sleeps when unused, so the first visit can take about a minute. Please upload made-up resumes only.*
+
+<img src="docs/home.png" alt="Home page showing an open job with five resumes read and two hidden talents" width="850">
+
+</div>
+
+## The problem
+
+Most resume screeners match keywords. Someone who only *lists* Python can score the same as someone who has *built* things with it, and a strong person with closely related skills never gets seen.
+
+This one asks a better question: **what can this resume actually prove?**
+
+## What makes it different
+
+### 1. Claim verification
+Each claimed skill is checked against the person's jobs, projects and courses. Click a claim to see its proof highlighted in the resume. When there is none, it says "Evidence not found" and suggests asking in the interview. It never calls anyone a liar.
+
+<img src="docs/proof.png" alt="Claims on the left, with the matching resume line highlighted on the right" width="850">
+
+### 2. Hidden talent finder
+Finds people who scored low but have proven skills that transfer, such as Flask to Django. A skill map shows what matches, what carries over and what training they need.
+
+<img src="docs/hidden-talent.png" alt="Skill map linking a candidate's proven skills to the skills the job needs" width="850">
+
+### 3. A ranking you can question
+Open "Why this rank?" to see what moved someone up or down, or change what matters most and watch the order update.
+
+<img src="docs/ranking.png" alt="Ranking page with smart search, priorities and the best match" width="850">
+
+**Also included:** smart search, blind screening that hides names, contact details, gender and college, side-by-side comparison, shortlists, dark mode and a one-page PDF report.
+
+## How scoring works
+
+| Best proof of a skill | Points |
+|---|---|
+| Used in a job | 100 |
+| Used in a project | 75 |
+| Course, certificate or education | 55 |
+| Only listed | 40 |
+| Not mentioned | 0 |
+
+Must-have skills count three times as much as nice-to-have ones, and relevant years count when the job asks for them. The scoring uses clear, fixed rules, so the same resume always gets the same score.
+
+## How it is built
+
+```mermaid
+flowchart LR
+    A[Recruiter's browser<br/>HTML, CSS, JavaScript] --> B[Node.js server<br/>login, jobs, uploads]
+    B --> C[Python service<br/>reads and scores resumes]
+    B --> D[(MySQL<br/>jobs, scores, proof)]
+```
 
 | Folder | What it is |
 |---|---|
-| `nlp-service/` | Python service that reads and scores resumes |
-| `backend/` | Node.js server: login, jobs, uploads, results |
+| `frontend/` | Website pages |
+| `backend/` | Node.js and Express server |
+| `nlp-service/` | Python and FastAPI service |
 | `database/` | MySQL tables |
-| `frontend/` | Website pages: HTML, CSS and JavaScript |
+| `docs/` | Screenshots and setup guide |
 
-## What you need
-Python 3.10+, Node.js 22+ and MySQL 8. MySQL must be running.
+**Privacy and security:** passwords are stored as salted hashes, each recruiter sees only their own jobs, and the Python service is not open to the internet.
 
-## First-time setup
+## Try it in two minutes
 
-**1. Python service**
-```
-cd nlp-service
-python -m venv venv
-venv\Scripts\activate          (Windows)
-source venv/bin/activate       (Mac or Linux)
-pip install -r requirements.txt
-```
+1. Open the live demo and create an account.
+2. Create a job and paste in the text of [`job.txt`](nlp-service/samples/job.txt).
+3. Upload the five made-up resumes from [`samples`](nlp-service/samples).
+4. The scores should be **94, 42, 35, 12 and 0**. Open each person to see why.
 
-**2. Node.js server**, in a second terminal
-```
-cd backend
-npm install
-copy .env.example .env         (Windows)
-cp .env.example .env           (Mac or Linux)
-```
-If you already used an earlier version, keep your `.env` and run `npm install` and `npm run setup-db` again. Your data stays.
+To run it on your own computer, see the [setup and API guide](docs/SETUP.md).
 
-Open `backend/.env` and enter your MySQL user name and password. Then create the tables:
-```
-npm run setup-db
-```
+## Known limits
 
-## Every time you run it
-Keep both terminals open.
-```
-Terminal 1, in nlp-service with venv active:   uvicorn app.main:app --port 8000
-Terminal 2, in backend:                        npm start
-```
+- It reads English resumes in PDF or Word. Scanned images cannot be read.
+- It knows a set list of skills, plus the exact name of any other skill you type in.
+- Blind screening reduces bias but cannot remove it. A person should always make the final decision.
 
-Then open **http://localhost:3000**, create an account and add a job. To try it with made-up people, paste the text of
-`nlp-service/samples/job.txt` as the job description and upload the five resumes in `nlp-service/samples/`.
+## Next ideas
 
-## Check that it works
-With both running, you can also open a third terminal in `backend`:
-```
-npm run demo
-```
-It creates a demo account and a job, uploads the five sample resumes and prints the ranking. The scores should be 94, 42, 35, 12 and 0.
+- Team notes on candidates
+- Hindi version
 
-To run the tests, keep the Python service on and use `npm test`. They use a separate database, `resume_screener_test`,
-so your MySQL user must be allowed to create databases.
+---
 
-## Website pages
-| Page | What it does |
-|---|---|
-| `login.html` | Sign in or create an account |
-| `index.html` | All jobs with progress |
-| `job.html` | Create or edit a job |
-| `upload.html` | Upload resumes and see problems |
-| `ranking.html` | Ranking, smart search, "Why this rank?", priorities, compare, shortlist |
-| `candidate.html` | Claim verification beside the resume |
-| `talent.html` | Hidden talent and skill map |
-| `report.html` | One-page report with PDF download |
-
-Colours and spacing are in `frontend/css/style.css`. The search and ranking rules are in `frontend/js/scoring.js`.
-To add skills, edit `nlp-service/data/make_data.py` and run it. It updates the Python service and the website together.
-
-Smart search understands skills, years, "and"/"or" and the kind of proof. It does not understand free-form wishes or "not".
-
-## Putting it online
-The `Dockerfile` runs the website and the Python service together, on any host that supports Docker, such as Render.
-Set `DB_HOST`, `DB_USER` and `DB_PASSWORD` there. The tables are created on the first start. It uses https cookies and
-database port 4000 (TiDB Cloud); set `DB_PORT=3306` for ordinary MySQL. The Python service stays private inside the container.
-
-## API
-Everything except sign up and login needs a signed-in recruiter, who can reach only their own jobs.
-Results hide personal details unless you add `?blind=0`.
-
-| Request | What it does |
-|---|---|
-| `POST /api/auth/signup`, `/login`, `/logout` | Account and sign-in |
-| `GET /api/auth/me` | Who is signed in |
-| `POST /api/jobs/parse` | Finds skills in a job description |
-| `GET, POST /api/jobs` | Lists jobs, creates a job |
-| `GET, PUT, DELETE /api/jobs/:id` | One job. Changing its skills scores every resume again |
-| `POST /api/jobs/:id/resumes` | Uploads resumes in the form field `files` |
-| `GET /api/jobs/:id/resumes` | Reading progress. Shows file names, which may contain a person's name |
-| `GET /api/jobs/:id/ranking` | Ranked candidates with proof |
-| `GET /api/jobs/:id/hidden-talent` | People with transferable skills |
-| `GET /api/candidates/:id/report.pdf` | The report as a PDF |
-| `GET /api/candidates/:id/file?blind=0` | The original resume |
-| `GET, DELETE /api/candidates/:id` | One candidate with their resume |
-| `PUT /api/candidates/:id/shortlist` | Send `{"shortlisted": true}` or `false` |
-| `POST /api/candidates/:id/retry` | Reads a failed resume again |
-
-## Privacy
-Resumes are personal data. Uploaded files are kept in `backend/uploads/`, which Git ignores along with `.env`, with a copy in the database.
-Deleting a candidate or a job also deletes the files. Tell applicants how their resume is used, and use made-up resumes for demos.
+Made by **Nikhil Ravindran**, Product Manager
