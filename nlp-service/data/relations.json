@@ -1,0 +1,392 @@
+[
+ {
+  "has": "Java",
+  "wants": "Python",
+  "strength": 0.7
+ },
+ {
+  "has": "C++",
+  "wants": "Python",
+  "strength": 0.65
+ },
+ {
+  "has": "C#",
+  "wants": "Python",
+  "strength": 0.7
+ },
+ {
+  "has": "JavaScript",
+  "wants": "Python",
+  "strength": 0.65
+ },
+ {
+  "has": "Ruby",
+  "wants": "Python",
+  "strength": 0.75
+ },
+ {
+  "has": "PHP",
+  "wants": "Python",
+  "strength": 0.6
+ },
+ {
+  "has": "Go",
+  "wants": "Python",
+  "strength": 0.65
+ },
+ {
+  "has": "Kotlin",
+  "wants": "Python",
+  "strength": 0.65
+ },
+ {
+  "has": "Python",
+  "wants": "Java",
+  "strength": 0.6
+ },
+ {
+  "has": "C#",
+  "wants": "Java",
+  "strength": 0.85
+ },
+ {
+  "has": "Kotlin",
+  "wants": "Java",
+  "strength": 0.9
+ },
+ {
+  "has": "C++",
+  "wants": "Java",
+  "strength": 0.7
+ },
+ {
+  "has": "JavaScript",
+  "wants": "Java",
+  "strength": 0.5
+ },
+ {
+  "has": "Java",
+  "wants": "C#",
+  "strength": 0.85
+ },
+ {
+  "has": "C++",
+  "wants": "C#",
+  "strength": 0.7
+ },
+ {
+  "has": "Java",
+  "wants": "Kotlin",
+  "strength": 0.85
+ },
+ {
+  "has": "Java",
+  "wants": "Go",
+  "strength": 0.6
+ },
+ {
+  "has": "C++",
+  "wants": "Go",
+  "strength": 0.65
+ },
+ {
+  "has": "Python",
+  "wants": "Go",
+  "strength": 0.6
+ },
+ {
+  "has": "Python",
+  "wants": "JavaScript",
+  "strength": 0.6
+ },
+ {
+  "has": "Java",
+  "wants": "JavaScript",
+  "strength": 0.6
+ },
+ {
+  "has": "JavaScript",
+  "wants": "TypeScript",
+  "strength": 0.9
+ },
+ {
+  "has": "C#",
+  "wants": "TypeScript",
+  "strength": 0.65
+ },
+ {
+  "has": "Java",
+  "wants": "TypeScript",
+  "strength": 0.6
+ },
+ {
+  "has": "Data Structures",
+  "wants": "Python",
+  "strength": 0.4
+ },
+ {
+  "has": "Data Structures",
+  "wants": "Java",
+  "strength": 0.4
+ },
+ {
+  "has": "Data Structures",
+  "wants": "JavaScript",
+  "strength": 0.4
+ },
+ {
+  "has": "OOP",
+  "wants": "Python",
+  "strength": 0.4
+ },
+ {
+  "has": "OOP",
+  "wants": "Java",
+  "strength": 0.45
+ },
+ {
+  "has": "Flask",
+  "wants": "Django",
+  "strength": 0.85
+ },
+ {
+  "has": "FastAPI",
+  "wants": "Django",
+  "strength": 0.8
+ },
+ {
+  "has": "Ruby on Rails",
+  "wants": "Django",
+  "strength": 0.75
+ },
+ {
+  "has": "Laravel",
+  "wants": "Django",
+  "strength": 0.7
+ },
+ {
+  "has": "Spring Boot",
+  "wants": "Django",
+  "strength": 0.65
+ },
+ {
+  "has": "Express.js",
+  "wants": "Django",
+  "strength": 0.6
+ },
+ {
+  "has": "Node.js",
+  "wants": "Django",
+  "strength": 0.55
+ },
+ {
+  "has": "Django",
+  "wants": "Flask",
+  "strength": 0.9
+ },
+ {
+  "has": "FastAPI",
+  "wants": "Flask",
+  "strength": 0.9
+ },
+ {
+  "has": "Django",
+  "wants": "FastAPI",
+  "strength": 0.8
+ },
+ {
+  "has": "Flask",
+  "wants": "FastAPI",
+  "strength": 0.85
+ },
+ {
+  "has": "ASP.NET",
+  "wants": "Spring Boot",
+  "strength": 0.75
+ },
+ {
+  "has": "Django",
+  "wants": "Spring Boot",
+  "strength": 0.6
+ },
+ {
+  "has": "Django",
+  "wants": "Node.js",
+  "strength": 0.6
+ },
+ {
+  "has": "Spring Boot",
+  "wants": "Node.js",
+  "strength": 0.6
+ },
+ {
+  "has": "Express.js",
+  "wants": "Node.js",
+  "strength": 0.95
+ },
+ {
+  "has": "Node.js",
+  "wants": "Express.js",
+  "strength": 0.85
+ },
+ {
+  "has": "Vue.js",
+  "wants": "React",
+  "strength": 0.8
+ },
+ {
+  "has": "Angular",
+  "wants": "React",
+  "strength": 0.75
+ },
+ {
+  "has": "React",
+  "wants": "Vue.js",
+  "strength": 0.8
+ },
+ {
+  "has": "Angular",
+  "wants": "Vue.js",
+  "strength": 0.75
+ },
+ {
+  "has": "React",
+  "wants": "Angular",
+  "strength": 0.7
+ },
+ {
+  "has": "Vue.js",
+  "wants": "Angular",
+  "strength": 0.7
+ },
+ {
+  "has": "JavaScript",
+  "wants": "React",
+  "strength": 0.6
+ },
+ {
+  "has": "PostgreSQL",
+  "wants": "MySQL",
+  "strength": 0.9
+ },
+ {
+  "has": "MySQL",
+  "wants": "PostgreSQL",
+  "strength": 0.9
+ },
+ {
+  "has": "Oracle Database",
+  "wants": "MySQL",
+  "strength": 0.85
+ },
+ {
+  "has": "SQL Server",
+  "wants": "MySQL",
+  "strength": 0.85
+ },
+ {
+  "has": "SQL",
+  "wants": "MySQL",
+  "strength": 0.85
+ },
+ {
+  "has": "SQL",
+  "wants": "PostgreSQL",
+  "strength": 0.85
+ },
+ {
+  "has": "MongoDB",
+  "wants": "SQL",
+  "strength": 0.5
+ },
+ {
+  "has": "MongoDB",
+  "wants": "MySQL",
+  "strength": 0.5
+ },
+ {
+  "has": "Pandas",
+  "wants": "SQL",
+  "strength": 0.45
+ },
+ {
+  "has": "Azure",
+  "wants": "AWS",
+  "strength": 0.8
+ },
+ {
+  "has": "Google Cloud",
+  "wants": "AWS",
+  "strength": 0.8
+ },
+ {
+  "has": "AWS",
+  "wants": "Azure",
+  "strength": 0.8
+ },
+ {
+  "has": "AWS",
+  "wants": "Google Cloud",
+  "strength": 0.8
+ },
+ {
+  "has": "Google Cloud",
+  "wants": "Azure",
+  "strength": 0.8
+ },
+ {
+  "has": "Docker",
+  "wants": "Kubernetes",
+  "strength": 0.6
+ },
+ {
+  "has": "Kubernetes",
+  "wants": "Docker",
+  "strength": 0.9
+ },
+ {
+  "has": "Statistics",
+  "wants": "Machine Learning",
+  "strength": 0.6
+ },
+ {
+  "has": "Pandas",
+  "wants": "Machine Learning",
+  "strength": 0.5
+ },
+ {
+  "has": "Machine Learning",
+  "wants": "Deep Learning",
+  "strength": 0.65
+ },
+ {
+  "has": "PyTorch",
+  "wants": "TensorFlow",
+  "strength": 0.85
+ },
+ {
+  "has": "TensorFlow",
+  "wants": "PyTorch",
+  "strength": 0.85
+ },
+ {
+  "has": "Machine Learning",
+  "wants": "NLP",
+  "strength": 0.65
+ },
+ {
+  "has": "Tableau",
+  "wants": "Power BI",
+  "strength": 0.85
+ },
+ {
+  "has": "Power BI",
+  "wants": "Tableau",
+  "strength": 0.85
+ },
+ {
+  "has": "Excel",
+  "wants": "Power BI",
+  "strength": 0.55
+ }
+]

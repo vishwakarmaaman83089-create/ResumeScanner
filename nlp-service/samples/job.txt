@@ -1,0 +1,8 @@
+Backend Developer
+Requirements
+Python, Django and SQL
+2+ years of experience
+REST API development
+Nice to have
+Docker
+AWS

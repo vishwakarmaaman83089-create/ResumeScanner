@@ -1,0 +1,432 @@
+{
+ "Python": {
+  "category": "programming",
+  "aliases": [
+   "python3"
+  ],
+  "proves": []
+ },
+ "Java": {
+  "category": "programming",
+  "aliases": [
+   "core java",
+   "java 8",
+   "java 11",
+   "java 17"
+  ],
+  "proves": []
+ },
+ "JavaScript": {
+  "category": "programming",
+  "aliases": [
+   "java script",
+   "es6"
+  ],
+  "proves": []
+ },
+ "TypeScript": {
+  "category": "programming",
+  "aliases": [],
+  "proves": [
+   "JavaScript"
+  ]
+ },
+ "C++": {
+  "category": "programming",
+  "aliases": [
+   "cpp"
+  ],
+  "proves": []
+ },
+ "C#": {
+  "category": "programming",
+  "aliases": [
+   "c sharp"
+  ],
+  "proves": []
+ },
+ "PHP": {
+  "category": "programming",
+  "aliases": [],
+  "proves": []
+ },
+ "Go": {
+  "category": "programming",
+  "aliases": [
+   "golang"
+  ],
+  "proves": []
+ },
+ "Kotlin": {
+  "category": "programming",
+  "aliases": [],
+  "proves": []
+ },
+ "Ruby": {
+  "category": "programming",
+  "aliases": [],
+  "proves": []
+ },
+ "Data Structures": {
+  "category": "fundamentals",
+  "aliases": [
+   "data structure",
+   "dsa",
+   "data structures and algorithms"
+  ],
+  "proves": []
+ },
+ "OOP": {
+  "category": "fundamentals",
+  "aliases": [
+   "object oriented programming",
+   "object-oriented programming",
+   "object oriented design"
+  ],
+  "proves": []
+ },
+ "Problem Solving": {
+  "category": "soft",
+  "aliases": [
+   "problem-solving"
+  ],
+  "proves": []
+ },
+ "Django": {
+  "category": "web framework",
+  "aliases": [
+   "django rest framework"
+  ],
+  "proves": [
+   "Python"
+  ]
+ },
+ "Flask": {
+  "category": "web framework",
+  "aliases": [],
+  "proves": [
+   "Python"
+  ]
+ },
+ "FastAPI": {
+  "category": "web framework",
+  "aliases": [
+   "fast api"
+  ],
+  "proves": [
+   "Python"
+  ]
+ },
+ "Spring Boot": {
+  "category": "web framework",
+  "aliases": [
+   "springboot",
+   "spring mvc",
+   "spring framework"
+  ],
+  "proves": [
+   "Java"
+  ]
+ },
+ "Node.js": {
+  "category": "web framework",
+  "aliases": [
+   "nodejs",
+   "node js"
+  ],
+  "proves": [
+   "JavaScript"
+  ]
+ },
+ "Express.js": {
+  "category": "web framework",
+  "aliases": [
+   "expressjs"
+  ],
+  "proves": [
+   "Node.js",
+   "JavaScript"
+  ]
+ },
+ "Laravel": {
+  "category": "web framework",
+  "aliases": [],
+  "proves": [
+   "PHP"
+  ]
+ },
+ "ASP.NET": {
+  "category": "web framework",
+  "aliases": [
+   ".net core",
+   "asp.net core"
+  ],
+  "proves": [
+   "C#"
+  ]
+ },
+ "Ruby on Rails": {
+  "category": "web framework",
+  "aliases": [
+   "rails"
+  ],
+  "proves": [
+   "Ruby"
+  ]
+ },
+ "React": {
+  "category": "frontend",
+  "aliases": [
+   "reactjs",
+   "react.js"
+  ],
+  "proves": [
+   "JavaScript"
+  ]
+ },
+ "Angular": {
+  "category": "frontend",
+  "aliases": [
+   "angularjs"
+  ],
+  "proves": [
+   "JavaScript"
+  ]
+ },
+ "Vue.js": {
+  "category": "frontend",
+  "aliases": [
+   "vue",
+   "vuejs"
+  ],
+  "proves": [
+   "JavaScript"
+  ]
+ },
+ "HTML": {
+  "category": "frontend",
+  "aliases": [
+   "html5"
+  ],
+  "proves": []
+ },
+ "CSS": {
+  "category": "frontend",
+  "aliases": [
+   "css3"
+  ],
+  "proves": []
+ },
+ "SQL": {
+  "category": "database",
+  "aliases": [],
+  "proves": []
+ },
+ "MySQL": {
+  "category": "database",
+  "aliases": [
+   "my sql"
+  ],
+  "proves": [
+   "SQL"
+  ]
+ },
+ "PostgreSQL": {
+  "category": "database",
+  "aliases": [
+   "postgres"
+  ],
+  "proves": [
+   "SQL"
+  ]
+ },
+ "Oracle Database": {
+  "category": "database",
+  "aliases": [
+   "oracle db",
+   "pl/sql"
+  ],
+  "proves": [
+   "SQL"
+  ]
+ },
+ "SQL Server": {
+  "category": "database",
+  "aliases": [
+   "mssql",
+   "t-sql"
+  ],
+  "proves": [
+   "SQL"
+  ]
+ },
+ "MongoDB": {
+  "category": "database",
+  "aliases": [
+   "mongo"
+  ],
+  "proves": []
+ },
+ "Redis": {
+  "category": "database",
+  "aliases": [],
+  "proves": []
+ },
+ "REST API": {
+  "category": "backend",
+  "aliases": [
+   "rest apis",
+   "restful api",
+   "restful apis",
+   "rest services",
+   "restful services"
+  ],
+  "proves": []
+ },
+ "Microservices": {
+  "category": "backend",
+  "aliases": [
+   "microservice"
+  ],
+  "proves": []
+ },
+ "AWS": {
+  "category": "cloud",
+  "aliases": [
+   "amazon web services"
+  ],
+  "proves": []
+ },
+ "Azure": {
+  "category": "cloud",
+  "aliases": [
+   "microsoft azure"
+  ],
+  "proves": []
+ },
+ "Google Cloud": {
+  "category": "cloud",
+  "aliases": [
+   "gcp",
+   "google cloud platform"
+  ],
+  "proves": []
+ },
+ "Docker": {
+  "category": "devops",
+  "aliases": [],
+  "proves": []
+ },
+ "Kubernetes": {
+  "category": "devops",
+  "aliases": [
+   "k8s"
+  ],
+  "proves": []
+ },
+ "CI/CD": {
+  "category": "devops",
+  "aliases": [
+   "ci cd",
+   "jenkins",
+   "github actions"
+  ],
+  "proves": []
+ },
+ "Linux": {
+  "category": "devops",
+  "aliases": [],
+  "proves": []
+ },
+ "Git": {
+  "category": "devops",
+  "aliases": [
+   "github",
+   "gitlab"
+  ],
+  "proves": []
+ },
+ "Machine Learning": {
+  "category": "machine learning",
+  "aliases": [
+   "scikit-learn",
+   "sklearn"
+  ],
+  "proves": []
+ },
+ "Deep Learning": {
+  "category": "machine learning",
+  "aliases": [
+   "neural networks"
+  ],
+  "proves": [
+   "Machine Learning"
+  ]
+ },
+ "TensorFlow": {
+  "category": "machine learning",
+  "aliases": [],
+  "proves": [
+   "Deep Learning",
+   "Machine Learning"
+  ]
+ },
+ "PyTorch": {
+  "category": "machine learning",
+  "aliases": [],
+  "proves": [
+   "Deep Learning",
+   "Machine Learning"
+  ]
+ },
+ "NLP": {
+  "category": "machine learning",
+  "aliases": [
+   "natural language processing"
+  ],
+  "proves": [
+   "Machine Learning"
+  ]
+ },
+ "Pandas": {
+  "category": "data",
+  "aliases": [],
+  "proves": [
+   "Python"
+  ]
+ },
+ "NumPy": {
+  "category": "data",
+  "aliases": [],
+  "proves": [
+   "Python"
+  ]
+ },
+ "Statistics": {
+  "category": "data",
+  "aliases": [
+   "statistical analysis"
+  ],
+  "proves": []
+ },
+ "Power BI": {
+  "category": "data",
+  "aliases": [
+   "powerbi"
+  ],
+  "proves": []
+ },
+ "Tableau": {
+  "category": "data",
+  "aliases": [],
+  "proves": []
+ },
+ "Excel": {
+  "category": "data",
+  "aliases": [
+   "ms excel",
+   "microsoft excel"
+  ],
+  "proves": []
+ }
+}
