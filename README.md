@@ -101,4 +101,5 @@ To run it on your own computer, see the [setup and API guide](docs/SETUP.md).
 
 ---
 
-Made by **Nikhil Ravindran**, Product Manager
+Made by **Vedant Vishwakarma**, Full stack devloper
+
