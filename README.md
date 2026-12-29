@@ -15,9 +15,9 @@ A resume screener for recruiters that shows the exact resume line behind every s
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)
 
-### [▶ Try the live demo](PASTE-YOUR-LIVE-LINK-HERE)
+### [▶ Try the live demo](https://vishwakarmaaman83089-create.github.io/ResumeScanner/demo/)
 
-*The free server sleeps when unused, so the first visit can take about a minute. Please upload made-up resumes only.*
+*The demo shows saved results for five made-up resumes, with no sign-in. Uploading and editing work only in the full app.*
 
 <img src="docs/home.png" alt="Home page showing an open job with five resumes read and two hidden talents" width="850">
 
@@ -81,12 +81,11 @@ flowchart LR
 
 ## Try it in two minutes
 
-1. Open the live demo and create an account.
-2. Create a job and paste in the text of [`job.txt`](nlp-service/samples/job.txt).
-3. Upload the five made-up resumes from [`samples`](nlp-service/samples).
-4. The scores should be **94, 42, 35, 12 and 0**. Open each person to see why.
+1. Open the [live demo](https://vishwakarmaaman83089-create.github.io/ResumeScanner/demo/) and choose **See ranking**.
+2. Open **See proof** for any person, then look at **Hidden talent**.
+3. The scores are **94, 42, 35, 12 and 0**, from the made-up resumes in [`samples`](nlp-service/samples).
 
-To run it on your own computer, see the [setup and API guide](docs/SETUP.md).
+To upload your own files, run the full app: see the [setup and API guide](docs/SETUP.md).
 
 ## Known limits
 
@@ -101,5 +100,5 @@ To run it on your own computer, see the [setup and API guide](docs/SETUP.md).
 
 ---
 
-Made by **Vedant Vishwakarma**, Full stack devloper
+Made by **Vedant Vishwakarma**, Full stack developer
 
